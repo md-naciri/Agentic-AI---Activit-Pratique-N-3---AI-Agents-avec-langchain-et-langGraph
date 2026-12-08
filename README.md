@@ -1,9 +1,9 @@
-# TP Agents IA — LangChain & LangGraph
+# LangChain agents playground
 
 ## Structure du projet
 
 ```
-langchain-agents-tp/
+langchain-agents-playground/
 ├── .env                          # Clés API (ne pas committer)
 ├── requirements.txt
 │
